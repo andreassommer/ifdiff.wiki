@@ -17,7 +17,7 @@ end
 The ignore_string must directly follow the line of code containing the if keyword. In particular, it SHOULD NOT be placed after the next line of code as in the following example.
 ```
 function dx = RHS(t,x,p)
-if ~isnumeric(t)\n
+if ~isnumeric(t)  
    error('Input *t* must be numeric.'); % ifdiff:ignore
 end
 ```
